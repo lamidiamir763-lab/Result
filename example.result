@@ -1,0 +1,22 @@
+// A task manager starts by defining its parts
+title="Task Manager"
+
+pagecolor="gradient of pink and light blue"
+textfont="Nunito, sans-serif"
+buttoncolor="pink"
+roundCorner=12
+
+
+
+taskInput = input where you write a task.
+addTaskButton = button you press to add the task.
+taskList = list that displays your tasks.
+removeTaskButton = button you press to remove a finished task.
+
+if addTaskButton is pressed then add task taskInput to taskList
+if removeTaskButton is pressed then delete one task from taskList
+
+print taskInput
+print addTaskButton
+print taskList
+print removeTaskButton

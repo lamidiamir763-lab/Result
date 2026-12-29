@@ -1,0 +1,67 @@
+{
+  "name": "result-language",
+  "displayName": "Result Language",
+  "description": "The Result programming language interpreter and VS Code syntax support.",
+  "version": "0.2.13",
+  "publisher": "result-language",
+  "main": "./src/extension.js",
+  "bin": {
+    "result": "./src/cli.js"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "result.preview",
+        "title": "Preview RESULT App",
+        "icon": "$(globe)"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "result.preview",
+          "when": "resourceLangId == result || resourceExtname == .result || resourceExtname == .rslt",
+          "group": "navigation@1"
+        }
+      ]
+    },
+    "languages": [
+      {
+        "id": "result",
+        "aliases": [
+          "Result",
+          "Result Language"
+        ],
+        "extensions": [
+          ".result",
+          ".rslt"
+        ],
+        "icon": {
+          "light": "./icons/result-light.svg",
+          "dark": "./icons/result-dark.svg"
+        },
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "result",
+        "scopeName": "source.result",
+        "path": "./syntaxes/result.tmLanguage.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "result-language-icons",
+        "label": "Result Language Icons",
+        "path": "./icons/result-icon-theme.json"
+      }
+    ]
+  }
+}

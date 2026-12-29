@@ -1,0 +1,5 @@
+.vscode/**
+test/**
+example.result
+icons/*.code-workspace
+result-language-*.vsix
